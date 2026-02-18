@@ -23,7 +23,7 @@ function isToolResultWithContent(
 interface ToolInvocationCardProps {
   toolUIPart: ToolUIPart;
   toolCallId: string;
-  needsConfirmation: boolean;
+  needsConfirmation?: boolean;
   onSubmit: ({
     toolCallId,
     result
